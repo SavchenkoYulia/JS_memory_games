@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="691c2a25-b63a-45ef-94f2-c38ccec0872e" name="kids_memory_game" url="http://localhost">
+        <fileTransfer mountedRoot="D:\Programms\OSPanel\home\kids_memory_game" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>
